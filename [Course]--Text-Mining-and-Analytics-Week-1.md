@@ -23,8 +23,8 @@ Text is the most expressive form of information in the sense that it can be used
 
 
 **基本概念**
-- 词汇分析（lexical analysis）
-- 语法分析（syntactic analysis）
+- 词汇分析（lexical analysis）: POS：97%
+- 语法分析（syntactic analysis）: Parsing：90%
 - 语义分析（semantic analysis）
 ![text_mining_landscape](../raw/master/image/text_mining_basic_concept.png)
 
