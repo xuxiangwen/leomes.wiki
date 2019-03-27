@@ -1,4 +1,4 @@
-Text Mining $ \approx$ Text Analyics： 把文本数据转化成高质量的信息或可用的知识。
+Text Mining 几乎等同于 Text Analyics： 把文本数据转化成高质量的信息或可用的知识。
 
 - 最小化人工
 - 提供更好决策支持的知识
