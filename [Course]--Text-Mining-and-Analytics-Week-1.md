@@ -18,7 +18,11 @@ Text is the most expressive form of information in the sense that it can be used
 **Landscape**
 ![text_mining_landscape](../raw/master/image/text_mining_landscape.png)
 
-**挑战**
+
+**基本概念**
+![text_mining_landscape](../raw/master/image/text_mining_basic_concept.png)
+
+**挑战**  
 为了有效的沟通，人们在表达时：
 - 假定受众已经知道，所以省略了许多常识。
 - 假定受众知道如何区分，所以有很多含糊的表达。
