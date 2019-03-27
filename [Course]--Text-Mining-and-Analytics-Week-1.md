@@ -13,3 +13,4 @@ Text is by far the most common type of information encountered by people.
 Text is the most expressive form of information in the sense that it can be used to describe other media such as video or images. 
 
 由于文本语义的丰富性和不确定性，人类可以识别其中的情感的含义。这如同，温度计来得到温度，GPS来获取位置信息。
+
