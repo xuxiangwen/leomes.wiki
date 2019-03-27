@@ -13,8 +13,10 @@ Text is by far the most common type of information encountered by people.
 Text is the most expressive form of information in the sense that it can be used to describe other media such as video or images. 
 
 为了有效的沟通，人们在表达时：
-- 假定受众已经知道，所以省略了许多公共的信息和知识
+- 假定受众已经知道，所以省略了许多常识。
 - 假定受众知道如何区分，所以有很多含糊的表达。
+
+![text_mining_landscape](https://github.com/xuxiangwen/leomes/raw/master/image/text_mining_landscape.png)
 
 由于文本语义的丰富性和不确定性，人类可以识别其中的情感的含义。这如同，温度计来得到温度，GPS来获取位置信息。
 
