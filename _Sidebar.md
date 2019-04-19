@@ -1,6 +1,6 @@
 ## Course
 * [Text Mining and Analytics](Text Mining and Analytics)
-* [Text Mining](Text Mining)
+* [Text Mining](TextMining)
 
 ## Technology
 * [Git](Git)
