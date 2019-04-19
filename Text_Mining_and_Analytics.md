@@ -1,2 +1,2 @@
 
-[Course]Text Mining and Analytics Week 1](%5BCourse%5DText-Mining-and-Analytics-Week-1)
+[Week 1](Text-Mining-and-Analytics-Week-1)
